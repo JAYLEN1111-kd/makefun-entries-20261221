@@ -1,9 +1,9 @@
-# cat21 gravity inspection vase shelf audit whiskers
+# santa21 reindeer union chimney traffic cookies
 import os
 TEXT = (
-    "I didn't knock it over, I promoted it to floor "
-    "model, where it now has unlimited shelf space "
-    "and front-row seats to deny everything."
+    "Sorry I'm late: the reindeer unionized, "
+    "demanded double-cookie overtime, "
+    "and Rudolph's nose was in airplane mode."
 )
 os.makedirs("/output", exist_ok=True)
 open("/output/entry.txt", "w").write(TEXT)
